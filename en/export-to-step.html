@@ -1,0 +1,113 @@
+<!doctype html> <html lang="en"> <head> <meta charset="utf-8"/> <meta name="viewport" content="width=device-width, initial-scale=1"/> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'"/> <meta name="referrer" content="strict-origin-when-cross-origin"/> <title>How to export STEP from SolidWorks, Inventor and more</title> <meta name="description" content="Menu-by-menu steps to export your assembly as STEP AP214 or AP242 from SolidWorks, Inventor, Fusion, FreeCAD, Onshape, Solid Edge and CATIA."/> <meta name="robots" content="index, follow, max-image-preview:large"/> <link rel="canonical" href="https://asiervoz.github.io/cadreel/en/export-to-step.html"/> <link rel="alternate" hreflang="es" href="https://asiervoz.github.io/cadreel/guias/exportar-a-step.html"/> <link rel="alternate" hreflang="en" href="https://asiervoz.github.io/cadreel/en/export-to-step.html"/> <link rel="alternate" hreflang="x-default" href="https://asiervoz.github.io/cadreel/guias/exportar-a-step.html"/> <meta property="og:type" content="article"/> <meta property="og:site_name" content="CADreel"/> <meta property="og:locale" content="en_GB"/> <meta property="og:locale:alternate" content="es_ES"/> <meta property="og:title" content="How to export STEP from your CAD program"/> <meta property="og:description" content="Exact menus for SolidWorks, Inventor, Fusion, FreeCAD, Onshape, Solid Edge and CATIA: AP214 or AP242, the whole assembly, colours and units."/> <meta property="og:url" content="https://asiervoz.github.io/cadreel/en/export-to-step.html"/> <meta property="og:image" content="https://asiervoz.github.io/cadreel/media/og/og-step.jpg"/> <meta property="og:image:width" content="1200"/> <meta property="og:image:height" content="630"/> <meta property="og:image:alt" content="Assembly exported to STEP and opened in CADreel"/> <meta name="twitter:card" content="summary_large_image"/> <meta name="twitter:title" content="How to export STEP from your CAD program"/> <meta name="twitter:description" content="Exact menus for SolidWorks, Inventor, Fusion, FreeCAD, Onshape, Solid Edge and CATIA: AP214 or AP242, the whole assembly, colours and units."/> <meta name="twitter:image" content="https://asiervoz.github.io/cadreel/media/og/og-step.jpg"/> <link rel="icon" href="../assets/logo/favicon.ico" sizes="32x32"/> <link rel="icon" href="../assets/logo/favicon.svg" type="image/svg+xml"/> <link rel="apple-touch-icon" href="../assets/logo/apple-touch-icon.png"/> <link rel="manifest" href="../manifest.json"/> <link rel="preload" href="../vendor/fuentes/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous"/> <link rel="preload" href="../vendor/fuentes/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous"/> <link rel="stylesheet" href="../css/estilo.css"/> <link rel="stylesheet" href="../css/guias.css"/> <script src="../js/tema.js"></script> <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://asiervoz.github.io/cadreel/#app",
+      "name": "CADreel",
+      "url": "https://asiervoz.github.io/cadreel/",
+      "description": "Free web tool that turns a CAD model (STEP, IGES, STL, GLB...) into a product video with exploded view, 360° turntable, X-ray or section. Everything runs in the browser: the file never leaves your computer.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web browser",
+      "browserRequirements": "Requires WebGL 2. Recommended: an up-to-date Chrome or Edge.",
+      "inLanguage": ["en", "es"],
+      "isAccessibleForFree": true,
+      "image": "https://asiervoz.github.io/cadreel/media/og/og-inicio.jpg",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://asiervoz.github.io/cadreel/en/export-to-step.html#howto",
+      "name": "How to export an assembly to STEP for an exploded-view video",
+      "description": "Menu steps to export the whole assembly as STEP AP214 or AP242, keeping its subassembly structure and colours, from the most common CAD programs.",
+      "inLanguage": "en",
+      "image": "https://asiervoz.github.io/cadreel/media/og/og-step.jpg",
+      "tool": [{ "@type": "HowToTool", "name": "CAD program with STEP export" }],
+      "step": [
+        {
+          "@type": "HowToSection",
+          "name": "SolidWorks",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "Open the assembly (.SLDASM) and activate the configuration you want to show." },
+            { "@type": "HowToStep", "position": 2, "text": "File, Save As. In Save as type, choose STEP AP214 (or AP242 if your version offers it)." },
+            { "@type": "HowToStep", "position": 3, "text": "Click Options and keep face and edge properties export on, which carries the colours." },
+            { "@type": "HowToStep", "position": 4, "text": "Save the file." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Autodesk Inventor",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "Open the assembly (.iam) with the model state you want to export." },
+            { "@type": "HowToStep", "position": 2, "text": "File, Export, CAD Format. Type: STEP files." },
+            { "@type": "HowToStep", "position": 3, "text": "In Options, choose application protocol 214 (or 242)." },
+            { "@type": "HowToStep", "position": 4, "text": "Save the file." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Autodesk Fusion",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "Organise the parts as components; convert loose bodies with Create Components from Bodies." },
+            { "@type": "HowToStep", "position": 2, "text": "File, Export. Type: STEP files." },
+            { "@type": "HowToStep", "position": 3, "text": "Save the file to your computer." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "FreeCAD",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "In Edit, Preferences, Import-Export, STEP, choose the AP214 scheme and millimetres as units." },
+            { "@type": "HowToStep", "position": 2, "text": "Select the assembly, or all the bodies you want to export, in the tree." },
+            { "@type": "HowToStep", "position": 3, "text": "File, Export, type STEP with colors (*.step *.stp)." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Onshape",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "Right-click the Assembly tab, Export." },
+            { "@type": "HowToStep", "position": 2, "text": "Format STEP; if a version is offered, AP242 or AP214." },
+            { "@type": "HowToStep", "position": 3, "text": "Leave the option to export each part as a separate file unticked and download the file." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Solid Edge",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "Open the assembly (.asm)." },
+            { "@type": "HowToStep", "position": 2, "text": "File, Save As, type STEP documents." },
+            { "@type": "HowToStep", "position": 3, "text": "In Options, choose AP214 (or AP242) and a single file for the whole assembly." },
+            { "@type": "HowToStep", "position": 4, "text": "Save the file." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "CATIA V5",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "In Tools, Options, General, Compatibility, STEP tab, choose AP214 (or AP242) and the assembly mode that writes everything to a single file." },
+            { "@type": "HowToStep", "position": 2, "text": "Open the product (.CATProduct) in design mode." },
+            { "@type": "HowToStep", "position": 3, "text": "File, Save As, type stp." }
+          ]
+        },
+        {
+          "@type": "HowToSection",
+          "name": "Check the STEP in CADreel",
+          "itemListElement": [
+            { "@type": "HowToStep", "position": 1, "text": "Open the STEP in CADreel by dropping it on the page or with Open my file." },
+            { "@type": "HowToStep", "position": 2, "text": "In the Model panel, check the number of parts and first-level subassemblies, and the size in millimetres." }
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "CADreel", "item": "https://asiervoz.github.io/cadreel/?lang=en" },
+        { "@type": "ListItem", "position": 2, "name": "Export to STEP", "item": "https://asiervoz.github.io/cadreel/en/export-to-step.html" }
+      ]
+    }
+  ]
+}
+</script> </head> <body> <header class="cabecera"> <a class="marca" href="../index.html?lang=en"><img class="logo-claro" src="../assets/logo/logo.svg" alt="CADreel" width="114" height="30"/><img class="logo-oscuro" src="../assets/logo/logo-oscuro.svg" alt="CADreel" width="114" height="30"/></a> <nav class="nav" aria-label="Main"> <a class="nav-herramienta" href="../index.html?lang=en">Open the tool</a> <a class="idioma" href="../guias/exportar-a-step.html" hreflang="es" lang="es">Español</a> </nav> </header> <nav class="guias-nav" aria-label="Guides"> <ul> <li><a href="export-to-step.html" aria-current="page">Export to STEP</a></li> <li><a href="free-exploded-view-video.html">Exploded-view video</a></li> <li><a href="360-product-turntable-video.html">360° turntable video</a></li> <li><a href="formats.html">Formats</a></li> <li><a href="gallery.html">Gallery</a></li> <li><a href="alternatives.html">Alternatives</a></li> <li><a href="faq.html">FAQ</a></li> </ul> </nav> <main class="guia"> <nav class="migas" aria-label="Breadcrumb"><ol><li><a href="../index.html?lang=en">CADreel</a></li><li>Export to STEP</li></ol></nav> <article> <h1>How to export your assembly to STEP for an exploded-view video</h1> <p class="entradilla">CADreel reads STEP, IGES and BREP, but not each program’s native format (SLDASM, IAM, CATProduct, F3D…): there is no free reader for them. Below are the menus for the most common CAD programs and the options worth ticking so the exploded view comes out right first time.</p> <div class="indice"> <p>In this guide</p> <ul> <li><a href="#which-step">AP214 or AP242</a></li> <li><a href="#before">Before you export</a></li> <li><a href="#solidworks">SolidWorks</a></li> <li><a href="#inventor">Inventor</a></li> <li><a href="#fusion">Fusion</a></li> <li><a href="#freecad">FreeCAD</a></li> <li><a href="#onshape">Onshape</a></li> <li><a href="#solid-edge">Solid Edge</a></li> <li><a href="#catia">CATIA</a></li> <li><a href="#check">Check the STEP</a></li> </ul> </div> <p>Menu names change a little between versions. If something does not match exactly, look for the equivalent option in the same dialog.</p> <h2 id="which-step">Which STEP to choose: AP214 or AP242</h2> <ul> <li><strong>AP214</strong> stores solid geometry, the assembly structure, part names and colours. It is the most compatible choice and our default recommendation.</li> <li><strong>AP242</strong> is the modern protocol that replaces AP203 and AP214. It also stores structure and colours, and can carry dimensions and tolerances (PMI), which CADreel does not use. If your program exports AP242 by default, that works just as well.</li> <li><strong>AP203</strong>: the geometry reads fine, but the first edition stores no colours. Avoid it if you want to keep the CAD appearances.</li> </ul> <p>If a STEP file gives trouble when opening, re-exporting it as AP214 is usually the quickest fix.</p> <h2 id="before">Before you export: checklist</h2> <ol> <li><strong>Export the whole assembly, not a single part.</strong> CADreel separates parts according to the model tree; with one part there is nothing to explode.</li> <li><strong>Keep the subassemblies.</strong> Avoid options such as “flatten assembly” or “export as a single part”. The explode works level by level: first-level subassemblies move apart first, then the parts inside each one.</li> <li><strong>One single file.</strong> If the program offers one file per part, choose a single file with the whole assembly. If you already have several files, you can open them together or in a ZIP: each file becomes one part, but without subassemblies.</li> <li><strong>Colours.</strong> Turn on colour or appearance export if it exists. If the file arrives without colours, CADreel offers Metal, Industrial paint (in any colour), Plastic or Mixed.</li> <li><strong>Units.</strong> STEP stores the units with the model. Once opened, CADreel shows the size in millimetres: if it is a thousand times too big or too small, check the export units.</li> <li><strong>Recognisable names.</strong> Fasteners are recognised by name (screw, bolt, nut, washer, pin, M8, DIN 912, ISO 4762…) and travel with their subassembly instead of flying off on their own. Library parts usually carry such names already.</li> <li><strong>Lighten large models.</strong> Remove whatever adds nothing to the video: catalogue fasteners with modelled threads, cables, inner parts that are never seen. As a guide, the browser copes with STEP files of up to about 20 MB (around 800 parts); above that its reader may run out of memory.</li> <li><strong>Suppressed and hidden.</strong> Suppressed components are usually not exported; hidden ones depend on the program. Leave visible only what you want in the video.</li> </ol> <h2 id="programs">Step by step in each program</h2> <section class="cad" id="solidworks"> <h3>SolidWorks</h3> <ol> <li>Open the assembly (<code>.SLDASM</code>) and activate the configuration you want to show.</li> <li><span class="menu">File → Save As…</span></li> <li>In “Save as type”, choose <strong>STEP AP214 (*.step;*.stp)</strong>. Depending on the version, AP242 is listed too; either works.</li> <li>Before saving, click <span class="menu">Options…</span> and keep face/edge properties export turned on: that is what carries the colours (the exact checkbox label varies slightly between versions).</li> <li>Save. Units are the document’s: check them under <span class="menu">Tools → Options → Document Properties → Units</span>.</li> </ol> </section> <section class="cad" id="inventor"> <h3>Autodesk Inventor</h3> <ol> <li>Open the assembly (<code>.iam</code>). If you use model states (or level-of-detail representations in older versions), activate the one you want to export.</li> <li><span class="menu">File → Export → CAD Format</span>. It is the same dialog as <span class="menu">Save Copy As</span>.</li> <li>In “Save as type”, choose <strong>STEP Files (*.stp; *.ste; *.step…)</strong>.</li> <li>Click <span class="menu">Options…</span> and choose application protocol <strong>214 (Automotive Design)</strong>, or <strong>242</strong> if your version has it. Depending on the version, you can also set the units in the same box.</li> <li>Save.</li> </ol> </section> <section class="cad" id="fusion"> <h3>Autodesk Fusion (formerly Fusion 360)</h3> <ol> <li>Make sure each part is a <strong>component</strong>, not a loose body inside the root component: the level-by-level explode follows the component tree. To convert bodies, select them in the browser, right-click → <span class="menu">Create Components from Bodies</span>.</li> <li><span class="menu">File → Export</span>.</li> <li>In “Type”, choose <strong>STEP Files (*.stp, *.step)</strong> and tick saving to your computer.</li> <li>Export. In most versions Fusion does not ask for a protocol; the STEP it writes opens without trouble.</li> </ol> </section> <section class="cad" id="freecad"> <h3>FreeCAD</h3> <ol> <li>Check the preferences once: <span class="menu">Edit → Preferences → Import-Export → STEP</span>. Choose the <strong>AP214</strong> scheme (recent versions also offer AP242) and millimetres as units.</li> <li>In the tree, select what you want to export: the assembly object (with FreeCAD 1.0’s built-in Assembly workbench) or all bodies and parts at once. With third-party assembly workbenches, depending on which one, you may need to select the container or the parts.</li> <li><span class="menu">File → Export…</span> and type <strong>STEP with colors (*.step *.stp)</strong>.</li> <li>Save. FreeCAD’s own format (<code>.FCStd</code>) cannot be opened directly in CADreel.</li> </ol> </section> <section class="cad" id="onshape"> <h3>Onshape</h3> <ol> <li>Use the <strong>Assembly</strong> tab, not the Part Studio, so the export keeps its subassembly structure.</li> <li>Right-click the tab → <span class="menu">Export…</span></li> <li>Format: <strong>STEP</strong>. If a version option appears, choose AP242 or AP214.</li> <li>Leave the box that exports each part as a separate file <strong>unticked</strong>: you want one STEP with everything.</li> <li>Choose to download the file and confirm.</li> </ol> </section> <section class="cad" id="solid-edge"> <h3>Solid Edge</h3> <ol> <li>Open the assembly (<code>.asm</code>).</li> <li><span class="menu">File → Save As → Save As…</span> In older versions the export may sit under “Save As Translated”.</li> <li>In “Save as type”, choose <strong>STEP Documents (*.stp, *.step)</strong>.</li> <li>Click <span class="menu">Options…</span>: depending on the version, choose protocol AP214 (or AP242) and the whole assembly in a single file.</li> <li>Save.</li> </ol> </section> <section class="cad" id="catia"> <h3>CATIA V5</h3> <ol> <li>Set the options first: <span class="menu">Tools → Options → General → Compatibility → STEP tab</span>. Choose <strong>AP214</strong> (or AP242 in releases that include it) and, under assembly mode, the option that writes everything to a single file while keeping the structure. Exact names change between releases.</li> <li>Open the product (<code>.CATProduct</code>), not a single part. If you work with a cache in visualisation mode, switch the product to design mode (<span class="menu">Edit → Representations → Design Mode</span>) before exporting; otherwise solids may be missing.</li> <li><span class="menu">File → Save As…</span> and choose type <strong>stp</strong>.</li> <li>Save. In 3DEXPERIENCE, STEP export depends on the version and your role; the same ideas apply: AP214 or AP242, the whole product, one file.</li> </ol> </section> <h3>Other programs</h3> <p>In Creo, NX, Rhino and others, look for “Export” or “Save a Copy” and choose STEP (AP214 or AP242) with the same precautions. If your program only exports meshes, CADreel also opens GLB/GLTF, OBJ, FBX, DAE, 3MF, PLY and STL; see the <a href="formats.html">formats table</a>.</p> <h2 id="check">Check the STEP in CADreel</h2> <ol class="pasos-guia"> <li><h3>Open it</h3><p>Drop the file on the page or use “Open my file”. The first time takes a little longer because the browser downloads OpenCascade; the file is read on your computer and is not uploaded anywhere.</p></li> <li><h3>Look at the part count</h3><p>The “Model” panel shows a line like “N parts in M first-level subassemblies”. If the model is a single part, exploding will have no effect: the STEP has lost the assembly, or you exported a part instead of the whole assembly.</p></li> <li><h3>Check the size</h3><p>The model’s dimensions in millimetres appear next to its name. If they look wrong, check the export units.</p></li> <li><h3>Fix the orientation if needed</h3><p>If the model lies on its side, change “Orientation” (Z up, Y up…) or use “Rotate 90° on the floor” to choose the face that is seen first.</p></li> </ol> <div class="nota cuidado"> <p><strong>If it will not open:</strong> when OpenCascade cannot interpret the file, it is usually an incomplete STEP or an unusual protocol; export it again as AP214. If the browser runs out of memory, simplify the model (no fasteners or highly detailed catalogue parts) or export just one subassembly.</p> </div> <div class="llamada"> <p><strong>Got your STEP?</strong> Open it in CADreel and download the video, or try a sample gearbox first.</p> <a class="boton grande primario" href="../index.html?lang=en">Try a sample model</a> </div> <p>Next: <a href="free-exploded-view-video.html">how to make the exploded-view video</a> (script, framing, length, format per channel and music).</p> </article> </main> <footer class="pie guias-pie"> <p class="lema">CADreel turns your CAD into a product video, free and in your browser. Your file never leaves your computer.</p> <a href="../acerca.html?lang=en">About</a> <a href="../quienes.html?lang=en">Who we are</a> <a href="../acerca.html?lang=en#privacidad">Privacy</a> <a href="../acerca.html?lang=en#licencias">Licences</a> <a href="../cambios.html?lang=en">Changelog</a> <a href="https://www.tiktok.com/@cadreels" rel="noopener">TikTok · @cadreels</a> <p class="pie-derechos">© 2026 Asier · All rights reserved. Copying, reverse engineering and redistribution of CADreel’s code are prohibited.</p> <span class="version">v0.1.2</span> </footer> </body> </html> 

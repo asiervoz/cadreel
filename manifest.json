@@ -1,0 +1,16 @@
+{
+  "name": "CADreel · vídeo de despiece desde tu CAD",
+  "short_name": "CADreel",
+  "description": "Convierte tu STEP en un vídeo de despiece en el navegador, gratis y sin que el archivo salga de tu ordenador.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f6f7f9",
+  "theme_color": "#5a3ff2",
+  "icons": [
+    { "src": "assets/logo/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/logo/icono-app-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/logo/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
